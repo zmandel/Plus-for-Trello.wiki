@@ -3,3 +3,4 @@
 [Google+](https://plus.google.com/109669748550259696558/posts)
 
 [Twitter](https://twitter.com/PlusForTrello)
+[Full change log](http://plusfortrello.blogspot.com/2014/12/change-log.html)
