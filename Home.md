@@ -5,3 +5,5 @@
 [Twitter](https://twitter.com/PlusForTrello)
 
 [Full change log](http://plusfortrello.blogspot.com/2014/12/change-log.html)
+
+[F.A.Q](http://plusfortrello.blogspot.com/2015/03/plus-for-trello-faq.html)
